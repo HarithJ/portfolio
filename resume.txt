@@ -1,0 +1,54 @@
+Harith Bakhrani DevOps Engineer | Software Engineer 
+Personal Information 
+Phone Number 
++254792488382 
+Email Address 
+harithjaved@gmail.com 
+LinkedIn 
+https://www.linkedin.com/in/harithj 
+GitHub 
+https://github.com/HarithJ 
+YouTube 
+https://www.youtube.com/channel/UCS9t Yqs2pq8IsvHdFwxFTwg 
+Technical Skills 
+Languages 
+Python, Django, Flask, Node JS 
+Cloud Vendors 
+Google Cloud Platform, AWS 
+CI/CD Platforms 
+Circle CI, Jenkins, Cloud Run 
+Logging and Monitoring 
+GCP Operation Suite 
+Configuration Management 
+Ansible, Docker 
+Infrastructure as Code 
+Packer, Terraform, Kubernetes 
+Certifications 
+Introduction to Computer Science and Programming using Python edX-MIT Online 
+Data structures, algorithms, debugging, and the notion of computation 
+Introduction to Computer Science edX-Harvard 
+Covering computer science concepts and algorithmic thinking 
+Experience 
+MuduPay 
+Summary: MuduPay enables African consumers to easily make Online and Local Payments, buy Airtime & Data, and Transfer money through their mobile money accounts. 
+Engineering Team Lead: June 2024 – November 2024 
+Location: Remote 
+● Led a comprehensive revamp of the POS system, resulting in an 80% increase in operational efficiency. 
+● Led the breakdown of payment integrations into a centralized payment service, resulting in 50% reduction in integration time for new payment providers and improved consistency across payment processing. 
+● Discovered and led the resolution of critical ERP tax system bugs, enhancing accuracy and reliability by 70%. Streamlined the UI for ease of use, reducing processing time and minimizing user errors. 
+DevOps and Backend Engineer: December 2021 – Present 
+Location: Remote 
+● Architected and set up highly scalable, fault-tolerant, secure, and cost-efficient cloud infrastructure on GCP using VPC, Auto-Scaling Linux VMs, Load Balancer, PostgreSQL Database, Secret Manager, and Firewall Rules. 
+● Configured and maintained CI/CD pipelines to automate our deployments. ● Helped Software Engineers find bottlenecks in their system through profiling. ● Identified DOS attacks and blocked them by enabling throttling via Cloud Armor thus saving costs by 15%. 
+Easy Solar 
+Summary: Easy Solar is providing pay-as-you-go solar technology, financing options, and solar hardware products for communities and businesses in Sierra Leone. 
+DevOps and Backend Engineer: October 2020 – July 2022 
+Location: Remote 
+● Automated the APK generation pipeline thus reducing development timelines. ● Utilized Secret Manager to facilitate secure injection of environment variables into Flask applications on Cloud Run. 
+● Built System Recommendation feature to enable users to estimate their daily power consumption and recommend a power system to fulfill their daily power needs. 
+Andela 
+Summary: Andela provides companies access to the top 1% of global tech talent. 
+DevOps Engineer: May 2018 – April 2020 
+Location: Kenya 
+● Actively participated in the onboarding process for the DevOps team and provided mentoring and guidance for new team members. 
+● Architected and rolled out a fault-tolerant infrastructure on GCP using Terraform, Docker, and Kubernetes for travel and procurement projects with up to 99.9% uptime.
