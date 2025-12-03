@@ -108,4 +108,47 @@ revealElements.forEach((element) => {
     revealObserver.observe(element);
 });
 
+// Testimonial Scroll Logic
+const testimonialGrid = document.querySelector('.testimonial-grid');
+const prevBtn = document.querySelector('.scroll-btn.prev');
+const nextBtn = document.querySelector('.scroll-btn.next');
+
+if (testimonialGrid && prevBtn && nextBtn) {
+    prevBtn.addEventListener('click', () => {
+        const cardWidth = testimonialGrid.querySelector('.testimonial-card').offsetWidth;
+        testimonialGrid.scrollBy({
+            left: -(cardWidth + 32), // 32 is roughly the gap size
+            behavior: 'smooth'
+        });
+    });
+
+    nextBtn.addEventListener('click', () => {
+        const cardWidth = testimonialGrid.querySelector('.testimonial-card').offsetWidth;
+        testimonialGrid.scrollBy({
+            left: cardWidth + 32,
+            behavior: 'smooth'
+        });
+    });
+}
+
+// Testimonial Focus Animation
+const testimonialCards = document.querySelectorAll('.testimonial-card');
+const focusObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+        } else {
+            entry.target.classList.remove('active');
+        }
+    });
+}, {
+    root: testimonialGrid,
+    threshold: 0.6, // Trigger when 60% visible
+    rootMargin: '0px -10% 0px -10%' // Narrow the detection area
+});
+
+testimonialCards.forEach((card) => {
+    focusObserver.observe(card);
+});
+
 console.log('👋 Looking to ship reliable infrastructure? harithjaved@gmail.com');
